@@ -1,24 +1,3 @@
-
-<?php
-
-$posts = [
-  ['title' => 'US news 1',
-   'published' => '16.09.2025',
-   'author' => 'Kaspar',
-   'body' => 'Some US news body 1'],
-    ['title' => 'U.S news 2',
-   'published' => '16.09.2025',
-   'author' => 'Martin',
-   'body' => 'Some U.S news body 2'],
-   ['title' => 'U.S news 2',
-   'published' => '16.09.2025',
-   'author' => 'Suursalu',
-   'body' => 'Some U.S news body 3']
-]; 
-
-?>
-
-
 <?php include __DIR__ . '/partials/header.php'; ?>
     <main class="container">
       <div class="row g-5">

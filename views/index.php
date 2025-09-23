@@ -1,27 +1,4 @@
-
-
-<?php
- 
-$posts = [
-  ['title' => 'World news 1',
-   'published' => '16.09.2025',
-   'author' => 'Kaspar',
-   'body' => 'Some world news body 1'],
-  ['title' => 'World news 2',
-   'published' => '16.09.2025',
-   'author' => 'Martin',
-   'body' => 'Some world news body 1'],
-  ['title' => 'World news 2',
-   'published' => '16.09.2025',
-   'author' => 'Suursalu',
-   'body' => 'Some world news body 1']
-];
-
-?>
-
 <?php include __DIR__ . '/partials/header.php'; ?>
-
-
 
 <main class="container">
   <?php include __DIR__ . '/partials/hero.php'; ?>
